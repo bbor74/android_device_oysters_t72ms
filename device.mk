@@ -99,6 +99,11 @@ PRODUCT_PROPERTY_OVERRIDES += \
 	persist.sys.language=ru \
 	persist.sys.country=RU
 
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.sys.cputype=DualCore-A23 \
+    ro.soc.manufacturer=Allwinner \
+    ro.soc.model=A23
+
 # Navigation bar
 PRODUCT_PROPERTY_OVERRIDES += \
 	qemu.hw.mainkeys=0
