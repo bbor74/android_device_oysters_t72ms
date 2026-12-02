@@ -7,3 +7,5 @@ init_daemon_domain(camera_init)
 allow camera_init init:unix_stream_socket connectto;
 allow camera_init property_socket:sock_file write;
 allow camera_init sysfs:file { getattr open read };
+
+allow camera_init media_settings_prop:property_service set;

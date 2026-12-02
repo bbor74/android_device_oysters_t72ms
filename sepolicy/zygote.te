@@ -1,0 +1,2 @@
+#============= zygote ==============
+allow zygote media_settings_prop:file { getattr open read };

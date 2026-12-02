@@ -5,3 +5,6 @@ allow cameraserver proc_meminfo:file { open read };
 
 #============= cameraserver ==============
 allow cameraserver sysfs:file { getattr open read };
+
+#============= cameraserver ==============
+allow cameraserver media_settings_prop:file { getattr open read };
